@@ -1,5 +1,5 @@
 {
-  "refreshed": "2026-12-19T17:19:33.452Z",
+  "refreshed": "2026-12-19T21:31:19.314Z",
   "stories": [
     {
       "id": "3711f11171cc5d8fdf27",
@@ -217020,6 +217020,1085 @@
           "excerpt": ""
         }
       ]
+    },
+    {
+      "id": "f55602e849a15426492b",
+      "title": "אגף התקציבים נגד מתווה הפטור מגיוס: \"השלכות שליליות של עשרות מיליארדי שקלים בשנה\" | חשיפה",
+      "topic": "finance",
+      "reported": "2026-12-19T18:15:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.mako.co.il/news-money/2026_q4/Article-129e442fa4f82a1033.htm",
+          "source": "n12-finance",
+          "publisher": "חדשות 12",
+          "reported": "2026-12-19T18:15:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "e64a0a6af47e3b6fbb6a",
+      "title": "איזנקוט שוחח עם נשיא האמירויות: \"נרחיב את שיתוף הפעולה הביטחוני\"",
+      "topic": "politics",
+      "reported": "2026-12-19T20:29:32.000Z",
+      "coverage": [
+        {
+          "url": "https://www.ynet.co.il/news/article/hkvidwn11qx",
+          "source": "ynet-news",
+          "publisher": "ynet",
+          "reported": "2026-12-19T20:29:32.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "764ffde1c448fb66482d",
+      "title": "לראשונה מאז שנבחר: רה\"מ איזנקוט שוחח עם נשיא איחוד האמירויות - אלו הסוגיות",
+      "topic": "politics",
+      "reported": "2026-12-19T20:38:44.000Z",
+      "coverage": [
+        {
+          "url": "https://www.walla.co.il/news/israel/383966749",
+          "source": "walla-politics",
+          "publisher": "וואלה",
+          "reported": "2026-12-19T20:38:44.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "f6ee8c3a58dc40a08276",
+      "title": "רה\"מ איזנקוט שוחח עם נשיא איחוד האמירויות",
+      "topic": "politics",
+      "reported": "2026-12-19T20:23:15.000Z",
+      "coverage": [
+        {
+          "url": "https://www.walla.co.il/news/breaking-news/383966747",
+          "source": "walla-politics",
+          "publisher": "וואלה",
+          "reported": "2026-12-19T20:23:15.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "4a7ef947cb73dd0cf9db",
+      "title": "דיווח: שלושה בני אדם חולצו לאחר תקיפה אמריקנית על סירה החשודה בהברחת סמים",
+      "topic": "world",
+      "reported": "2026-12-19T18:57:54.000Z",
+      "coverage": [
+        {
+          "url": "https://www.walla.co.il/news/breaking-news/383966741",
+          "source": "walla-politics",
+          "publisher": "וואלה",
+          "reported": "2026-12-19T18:57:54.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "f0af7998e87943ce6534",
+      "title": "אגף תקציבים נגד מתווה הגיוס: נזק כלכלי השקול למחיקת חצי מההייטק, ביטול דה פקטו של חובת הגיוס",
+      "topic": "finance",
+      "reported": "2026-12-19T21:37:00.000Z",
+      "coverage": [
+        {
+          "url": "https://finance.walla.co.il/item/3880025",
+          "source": "walla-finance",
+          "publisher": "וואלה",
+          "reported": "2026-12-19T21:37:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "91f36870a4372bb0afd5",
+      "title": "בכירים במגזר העסקי: \"הערבים הם חלק בלתי נפרד מאיתנו, פוליטיקאים רעים מחרחרים ריב ומדון\"",
+      "topic": "finance",
+      "reported": "2026-12-19T21:12:00.000Z",
+      "coverage": [
+        {
+          "url": "https://finance.walla.co.il/item/3880023",
+          "source": "walla-finance",
+          "publisher": "וואלה",
+          "reported": "2026-12-19T21:12:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "02907a400187d4980698",
+      "title": "נשיא איחוד האמירויות שוחח עם ראש הממשלה איזנקוט: \"בירך אותו על כניסתו לתפקיד\"",
+      "topic": "politics",
+      "reported": "2026-12-19T21:04:06.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/news/geopolitics/article/22099362",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T21:04:06.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "d2e842b541105cecc047",
+      "title": "הורשע במסירת מידע לאיראן ומת - ראש עיריית רהט ספד",
+      "topic": "world",
+      "reported": "2026-12-19T20:29:54.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/news/article/22099055",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T20:29:54.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "08a68de00fe919089f2e",
+      "title": "בגלל המלחמה: הנבחרת שדורשת כרטיס אוטומטי למונדיאל",
+      "topic": "world",
+      "reported": "2026-12-19T18:47:53.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/sport/world-soccer/article/22098554",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T18:47:53.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "699f0528db4641a5fc54",
+      "title": "עדי בוזגלו בעדכון רפואי מדאיג: \"אני כבר ממש על הגבול של חירשות\"",
+      "topic": "space",
+      "reported": "2026-12-19T18:23:09.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/forreal/localy/article/22098201",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T18:23:09.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "d77a0fd053332e16b73a",
+      "title": "המשפחה והמלחמה הכריעו: הסיבה לעזיבתו של רוי נאווי",
+      "topic": "world",
+      "reported": "2026-12-19T18:18:20.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/sport/israeli-soccer/article/22098383",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T18:18:20.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "f2f62f71c63dc0ce8d55",
+      "title": "הדרמה הרפואית של אורטל עמר: ''איתי צעק, לבית חולים''",
+      "topic": "space",
+      "reported": "2026-12-19T17:29:13.000Z",
+      "coverage": [
+        {
+          "url": "https://www.israelhayom.co.il/culture/internet-culture/article/22098013",
+          "source": "israelhayom",
+          "publisher": "ישראל היום",
+          "reported": "2026-12-19T17:29:13.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "04146abbf6dc76a9df3d",
+      "title": "רשמי: המאמן החדש של רביבו באלצ`ה",
+      "topic": "sports",
+      "reported": "2026-12-19T20:42:21.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=378&docID=573987",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T20:42:21.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "472647ece080b5f17e5c",
+      "title": "ניצחון שלישי ברצף לרחובות, אשדוד שישית",
+      "topic": "sports",
+      "reported": "2026-12-19T20:35:09.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=1716&docID=573986",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T20:35:09.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "b651dee2c9d3ef3b5db2",
+      "title": "מסי לא הצליח: השיא המדהים של ראפיניה",
+      "topic": "sports",
+      "reported": "2026-12-19T20:20:22.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=378&docID=573983",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T20:20:22.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "566ad29a30238e4a0095",
+      "title": "בשל הקריאות נגד אוריין גורן: הוגשה תלונה פלילית",
+      "topic": "sports",
+      "reported": "2026-12-19T20:12:33.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=3075&docID=573982",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T20:12:33.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "73687411d1a8605606af",
+      "title": "אצילי התערב: העימות של חזיזה ויוספי",
+      "topic": "sports",
+      "reported": "2026-12-19T19:37:43.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573979",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T19:37:43.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "56a740912978a970e33b",
+      "title": "נופלת מהרגליים? הבעיה שרודפת את בית\"ר",
+      "topic": "sports",
+      "reported": "2026-12-19T19:22:45.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573978",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T19:22:45.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "88442c8eeb8cc6cc3ef0",
+      "title": "אלמוג כהן: \"אצילי לא פתח כי לא התאים לשיטה\"",
+      "topic": "sports",
+      "reported": "2026-12-19T19:20:39.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573977",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T19:20:39.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "1a26b4ae66078dac1ff7",
+      "title": "חשש בנתניה: הפציעה ממנה סובל אזוגי",
+      "topic": "sports",
+      "reported": "2026-12-19T19:17:52.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573976",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T19:17:52.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "a8609aba2b627bc41549",
+      "title": "יבוא לאלמוג כהן בסיוטים\": מתיאוס דאבו במוקד",
+      "topic": "sports",
+      "reported": "2026-12-19T19:07:41.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573974",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T19:07:41.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "46200307f2e21a26e573",
+      "title": "\"טים ואסה וטים אלייז`ה? זה פשוט לא נכון\"",
+      "topic": "sports",
+      "reported": "2026-12-19T18:50:42.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=274&docID=573973",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T18:50:42.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "7a7ed184a301dfc3984e",
+      "title": "סיבה לדאגה? לוקה גדראני הוחלף במחצית עם כאבים",
+      "topic": "sports",
+      "reported": "2026-12-19T18:42:17.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573972",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T18:42:17.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "4241335b6adb0204c654",
+      "title": "צמד לאוז`בולט, יצחקי ואנורתוזיס הפסידו",
+      "topic": "sports",
+      "reported": "2026-12-19T18:34:46.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=3075&docID=573971",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T18:34:46.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "9925e5d14b6fe0ba219a",
+      "title": "יוסי אבוקסיס: \"מה שחשוב בעיניי זה התוצאות\"",
+      "topic": "sports",
+      "reported": "2026-12-19T18:19:18.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573970",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T18:19:18.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "fdaccb5405b31e41eb6e",
+      "title": "מהשחקנים המהפנטים בליגה. הסעיף של איסאק",
+      "topic": "sports",
+      "reported": "2026-12-19T18:09:17.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=11840&docID=573968",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T18:09:17.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "8f570fb65b1a4e00e771",
+      "title": "שיא עונתי: הכישרון המפתיע של דניאל פרץ",
+      "topic": "sports",
+      "reported": "2026-12-19T17:41:11.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=3075&docID=573959",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T17:41:11.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "871a3209ca645e6f941e",
+      "title": "\"פשע שאנחנו נראים ככה\": אלמוג כהן ובית\"ר ירושלים במוקד",
+      "topic": "sports",
+      "reported": "2026-12-19T17:40:01.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=64&docID=573958",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T17:40:01.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "8146681b95df0079b6b6",
+      "title": "ניב גוטליב: \"יש לי בטן מלאה, חיים מחודש לחודש\"",
+      "topic": "sports",
+      "reported": "2026-12-19T17:38:20.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=11840&docID=573957",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T17:38:20.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "b519ab5aa74b8c36f80d",
+      "title": "ג'רמי קלארקסון תוקף את לואיס המילטון: מקבל את דעותיו מאלגוריתם",
+      "topic": "sports",
+      "reported": "2026-12-19T17:32:26.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=11283&docID=573956",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T17:32:26.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "584457a5e6068a999488",
+      "title": "אליאסי נפגע בקרסול והוחלף במחצית",
+      "topic": "sports",
+      "reported": "2026-12-19T17:15:49.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=3075&docID=573955",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T17:15:49.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "01c9569928fadc30a2ac",
+      "title": "צמד לגאקפו ב-1:2 של ליברפול על טוטנהאם",
+      "topic": "sports",
+      "reported": "2026-12-19T16:46:42.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=252&docID=573954",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T16:46:42.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "d449ef8c63b1da01eff1",
+      "title": "\"היתה תקופה מורכבת, מקווים לדרך חדשה\"",
+      "topic": "sports",
+      "reported": "2026-12-19T16:25:35.000Z",
+      "coverage": [
+        {
+          "url": "https://www.sport5.co.il/articles.aspx?FolderID=274&docID=573951",
+          "source": "sport5",
+          "publisher": "ספורט 5",
+          "reported": "2026-12-19T16:25:35.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "0b3a39221f2b26cbcec6",
+      "title": "רשמית: אדוארדו קודט יאמן את רוי רביבו באלצ'ה",
+      "topic": "sports",
+      "reported": "2026-12-19T21:04:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542200.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T21:04:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "031f5a852757883783c9",
+      "title": "דאבל דאבל ראשון בקריירה: הוכשטטר כיכב בגרמניה",
+      "topic": "sports",
+      "reported": "2026-12-19T20:51:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542198.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T20:51:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "758f789da07ba03b7f5e",
+      "title": "פשוט לא עוצר: המספרים המטורפים של ראפיניה",
+      "topic": "sports",
+      "reported": "2026-12-19T20:14:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542197.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T20:14:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "8c4e8356339ef3c427ed",
+      "title": "דקה 60: ברצלונה - סוסיאדד 0:3",
+      "topic": "sports",
+      "reported": "2026-12-19T20:00:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542151.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T20:00:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "c35657153f7bbac687d9",
+      "title": "קודי גאקפו: היינו צריכים את הניצחון הזה",
+      "topic": "sports",
+      "reported": "2026-12-19T19:57:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542196.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:57:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "b224879a61d1c6fa992b",
+      "title": "אלמוג כהן: המטרות לא השתנו, סיכומים עושים בסוף",
+      "topic": "sports",
+      "reported": "2026-12-19T19:51:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542194.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:51:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "1b48bc6b53c28488c4b7",
+      "title": "\"כאן בבית אנחנו רוצים לשחק את הכדורסל הכי טוב\"",
+      "topic": "sports",
+      "reported": "2026-12-19T19:50:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542195.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:50:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "ace28928fd3dae846200",
+      "title": "דקה 82: רומא - יובנטוס 3:0",
+      "topic": "sports",
+      "reported": "2026-12-19T19:45:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542150.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:45:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "ca92ac0ce5a17940655c",
+      "title": "מיצ׳יץ׳: \"אין דבר כזה, אני חבר טוב של בראיינט\"",
+      "topic": "sports",
+      "reported": "2026-12-19T19:21:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542193.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:21:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "bd065ac1e79def6ce58a",
+      "title": "\"אם תהיה אפשרות להחליף זר או שניים, נחליף\"",
+      "topic": "sports",
+      "reported": "2026-12-19T19:14:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542192.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T19:14:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "e6c68a93677d57d83cee",
+      "title": "צמד לאוז'בולט, יצחקי ואנורתוזיס נכנעו לאפולון",
+      "topic": "sports",
+      "reported": "2026-12-19T18:57:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542191.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T18:57:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "dd476f6e32a9c646ff16",
+      "title": "ברדה: קיבלנו אישור להתחזק, נחזור הביתה בקרוב",
+      "topic": "sports",
+      "reported": "2026-12-19T18:39:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542189.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T18:39:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "7faf7b78dea3e9a20a53",
+      "title": "רשמית: רוברט אלן חתם באליצור קריית אתא",
+      "topic": "sports",
+      "reported": "2026-12-19T18:25:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542188.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T18:25:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "7d87385727aea113d1b9",
+      "title": "לא באה לסיבוב: לאן נעלמה התנופה של הפועל ת\"א?",
+      "topic": "sports",
+      "reported": "2026-12-19T18:19:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542187.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T18:19:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "b4af0d933d57d45e85f9",
+      "title": "משלחת מפרנצווארוש נפגשה עם ראשי מכבי וזוארץ",
+      "topic": "sports",
+      "reported": "2026-12-19T17:44:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542186.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T17:44:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "52ccbbe223ded145246e",
+      "title": "בעלי התפקידים החדשים נצפו במשחק של הפועל ת\"א",
+      "topic": "sports",
+      "reported": "2026-12-19T17:40:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542184.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T17:40:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "81cdef433581dd6d00f9",
+      "title": "השלימה עליה דאבל: נתניה ניצחה 1:3 את בית\"ר",
+      "topic": "sports",
+      "reported": "2026-12-19T17:30:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542149.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T17:30:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "00a4906866a53e05e3cd",
+      "title": "חזרה למסלול: ליברפול גברה 1:2 על טוטנהאם",
+      "topic": "sports",
+      "reported": "2026-12-19T17:00:00.000Z",
+      "coverage": [
+        {
+          "url": "https://www.one.co.il/Article/542174.html?ref=rss",
+          "source": "one-sport",
+          "publisher": "ONE",
+          "reported": "2026-12-19T17:00:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "3254ce0456000bada556",
+      "title": "רשמית: זה מאמנו החדש של רוי רביבו באלצ'ה",
+      "topic": "sports",
+      "reported": "2026-12-19T20:37:12.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/world-soccer/article/2026816/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T20:37:12.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "c57d9d50b6fd476d4206",
+      "title": "\"יהודי בן *ונה\": הסערה סביב אוריין גורן מגיעה לבית המשפט",
+      "topic": "sports",
+      "reported": "2026-12-19T20:25:08.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/israeli-soccer/israelis-abroad/article/2026794/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T20:25:08.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "c7317f554d242846166f",
+      "title": "סקאריולו צפה בישראלים מצטיינים: \"משהו שנצטרך לתת עליו את הדעת\"",
+      "topic": "sports",
+      "reported": "2026-12-19T20:12:50.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/israeli-basketball/winner-basketball-league/article/2026778/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T20:12:50.000Z",
+          "excerpt": ""
+        },
+        {
+          "url": "https://sports.walla.co.il/item/3880029",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-19T23:06:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "df629777ff79b1bbf0a5",
+      "title": "רוני לוי שיגר הצהרה מסקרנת, אלמוג כהן חשף מדוע עומר אצילי לא פתח",
+      "topic": "sports",
+      "reported": "2026-12-19T19:52:07.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2026749/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T19:52:07.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "25369825edad02007d55",
+      "title": "כמעט 3 מיליון יורו: הטניסאי הבכיר בעולם נפל קורבן להונאת ענק",
+      "topic": "sports",
+      "reported": "2026-12-19T19:40:18.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/other-industries/tennis/article/2026734/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T19:40:18.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "22c7f73d8cdb11cf3211",
+      "title": "דרמה לפני המשחק של ריאל מדריד: נזק נגרם לגג האצטדיון, הכבאים הוזעקו",
+      "topic": "sports",
+      "reported": "2026-12-19T19:01:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/world-soccer/article/2026695/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T19:01:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "4c8ea7a5872ea0c136f3",
+      "title": "זעזוע בעולם הטניס: שחקנית הורחקה ל-18 שנים בעקבות הטיית משחקים",
+      "topic": "sports",
+      "reported": "2026-12-19T18:50:52.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/other-industries/tennis/article/2026680/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T18:50:52.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "76cf036d6510c264e9a6",
+      "title": "הטעות של דונארומה עלולה לעלות לו ביוקר? מאמן מנצ'סטר סיטי שלח מסר ברור",
+      "topic": "sports",
+      "reported": "2026-12-19T18:42:55.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/world-soccer/article/2026678/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T18:42:55.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "ea65351dd62fa464e769",
+      "title": "עירוני קרית אתא צירפה את שחקן הפנים רוברט אלן",
+      "topic": "sports",
+      "reported": "2026-12-19T18:17:47.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/israeli-basketball/winner-basketball-league/article/2026662/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T18:17:47.000Z",
+          "excerpt": ""
+        },
+        {
+          "url": "https://sports.walla.co.il/item/3880024",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-19T21:14:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "66286c16ab5ff0a3ee7f",
+      "title": "מזל טוב! כוכבי הכדורסל מצפים לילד משותף ראשון",
+      "topic": "sports",
+      "reported": "2026-12-19T17:41:31.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/square/article/2026615/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T17:41:31.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "db16e3b7ad8450137aa1",
+      "title": "לפני בית\"ר ירושלים: המחווה של אוהדי מכבי נתניה לזכרה של לירית בלבן",
+      "topic": "sports",
+      "reported": "2026-12-19T17:35:36.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/israeli-soccer/ligat-haal/article/2026602/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T17:35:36.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "41ef8b99e133e9ecc756",
+      "title": "צפו: הילד שבכה אחרי שראה שהפועל תל אביב בדרך להחתמה נוצצת",
+      "topic": "sports",
+      "reported": "2026-12-19T17:34:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/world-basketball/article/2026600/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T17:34:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "66a3f89c4371195e7515",
+      "title": "לא באלדה: דיווח – שחקן ברצלונה שוקל לעזוב כבר בינואר",
+      "topic": "sports",
+      "reported": "2026-12-19T17:23:48.000Z",
+      "coverage": [
+        {
+          "url": "https://sport1.maariv.co.il/world-soccer/article/2026591/",
+          "source": "sport1",
+          "publisher": "ספורט 1",
+          "reported": "2026-12-19T17:23:48.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "cef48d280085e7cd0347",
+      "title": "עוד כוכב גמר את העונה: אוקלהומה סיטי מתפרקת",
+      "topic": "sports",
+      "reported": "2026-12-20T00:21:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sports.walla.co.il/item/3880036",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-20T00:21:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "a724f1ddb306a7e4d76d",
+      "title": "פרשת ההונאה בפורמולה 1: סשה זברב \"נעקץ\" ב-3 מיליון יורו",
+      "topic": "sports",
+      "reported": "2026-12-20T00:09:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sports.walla.co.il/item/3880034",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-20T00:09:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "59a315f96b2b48463e52",
+      "title": "רחובות ממשיכה לדהור, הוד השרון ניצחה בתום דרמה גדולה",
+      "topic": "sports",
+      "reported": "2026-12-19T23:51:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sports.walla.co.il/item/3880033",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-19T23:51:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "7d4a08971177f37f608c",
+      "title": "בעקבות האיומים על אוריין גורן: הוגשה תלונה פלילית",
+      "topic": "sports",
+      "reported": "2026-12-19T23:36:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sports.walla.co.il/item/3880031",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-19T23:36:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "247d23f199a8db3ce611",
+      "title": "אלמוג כהן: \"עזו היחיד שמביא אקסטרה. אצילי פחות התאים היום\"",
+      "topic": "sports",
+      "reported": "2026-12-19T22:47:00.000Z",
+      "coverage": [
+        {
+          "url": "https://sports.walla.co.il/item/3880028",
+          "source": "walla-sport",
+          "publisher": "וואלה ספורט",
+          "reported": "2026-12-19T22:47:00.000Z",
+          "excerpt": ""
+        }
+      ]
+    },
+    {
+      "id": "caaa65e07c033d6e11c3",
+      "title": "דיווח: הוגשה תלונה פלילית בעקבות הקריאות האנטישמיות נגד אוריין גורן",
+      "topic": "sports",
+      "reported": "2026-12-19T20:31:53.000Z",
+      "coverage": [
+        {
+          "url": "https://www.ynet.co.il/sport/worldsoccer/article/rjwq00vv11ql",
+          "source": "ynet-sport",
+          "publisher": "ynet ספורט",
+          "reported": "2026-12-19T20:31:53.000Z",
+          "excerpt": ""
+        }
+      ]
     }
   ],
   "briefs": {
@@ -217290,77 +218369,77 @@
       "40118d03b36bf1d0be3c"
     ],
     "2026-12-19": [
-      "f8f42330f5c1dbddca43",
-      "8845b0d02bf88b0c66c8",
-      "3553c1400c5233007f50",
-      "a7d0fd24a716f51d9ca7",
-      "f43612c42e196365c257"
+      "cef48d280085e7cd0347",
+      "f0af7998e87943ce6534",
+      "02907a400187d4980698",
+      "d2e842b541105cecc047",
+      "699f0528db4641a5fc54"
     ]
   },
   "feeds": {
     "ynet-news": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "ynet-finance": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "ynet-tech": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "ynet-sport": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "israelhayom": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "sport5": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "one-sport": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "sport1": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "walla-sport": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "n12-politics": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "n12-finance": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "ynet-space": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "walla-politics": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "walla-tech": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "walla-finance": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "haaretz": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     },
     "c14": {
       "ok": false,
@@ -217368,7 +218447,7 @@
     },
     "i24-he": {
       "ok": true,
-      "lastSuccess": "2026-12-19T17:19:33.452Z"
+      "lastSuccess": "2026-12-19T21:31:19.314Z"
     }
   },
   "hebrew": {
